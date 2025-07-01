@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Metronome Programmable</string>
+    <string name="app_title">Metronome Programmable</string>
+    <string name="tempo">Tempo</string>
+    <string name="beat">Beat</string>
+    <string name="tempo_unit">BPM</string>
+    <string name="beat_unit">Percussions \npar Mesures</string>
+
+    <string name="switch_modes">Modes</string>
+    <string name="classic_switch">Classique</string>
+    <string name="programming_switch">Programmation</string>
+
+    <string name="icon_Metronome">Metronome</string>
+    <string name="icon_motherBoard">Programmation</string>
+
+    <string name="scriptTitle">Script </string>
+    <string name="optionsTitle">Options </string>
+
+    <string name="add_step">Ajouter\nune Étape</string>
+    <string name="resetScript">Réinitialiser\nle Script</string>
+
+    <string name="step">Étape </string>
+    <string name="tempoNumber">Tempo\n(BPM) </string>
+    <string name="beatNumber">Percussions\npar Mesures </string>
+    <string name="measureNumber">Nombre\nde Mesures </string>
+
+    <string name="TimerText">Compte à Rebours : </string>
+    <string name="durationText">Durée:          Mesures </string>
+    <string name="speedText">Vitesse:              BPM </string>
+    <string name="loopText">Boucle </string>
+
+    <string name="measure">Mesure :</string>
+    <string name="stepTwoPoints">Étape :</string>
+
+    <string name="stopScriptText">Arrêter\nle Script</string>
+    <string name="restartFromStep">Recommencer\nde l\'étape :</string>
+
+    <string name="scriptName">Nom :</string>
+    <string name="deleteScript">Supprimer\nle Script</string>
+    <string name="OK">OK</string>
+
+    <string name="speedMultiplier">Multiplicateur de \n  Vitesse :</string>
+
+
+    <string name="baseStepInputFieldValue">1</string>
+    <string name="SquareImageDescription">Square with round edges</string>
+    <string name="basePreviewScript">0/0</string>
+    <string name="baseCountDownNumber">4</string>
+    <string name="SwitchModesDescription">Rectangle with round edges except for one side</string>
+    <string name="playButtonDescription">circle with triangle inside</string>
+    <string name="minusButtonDescription">Square with round edges with a minus sign in the middle</string>
+    <string name="plusButtonDescription">Square with round edges with a plus sign in the middle</string>
+    <string name="baseTempoInputFieldText">60</string>
+    <string name="baseBeatInputFieldText">4</string>
+    <string name="NLogoDescription">a N image representing Nerter</string>
+
+
+
+
+
+
+
+</resources>
