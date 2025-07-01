@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/scriptTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:text="@string/scriptTitle"
+        android:textColor="@color/greenMainColor"
+        android:textSize="26sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/arrowDropDown"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/down_arrow"
+        app:layout_constraintBottom_toBottomOf="@+id/scriptDropDown"
+        app:layout_constraintEnd_toEndOf="@+id/scriptDropDown"
+        app:layout_constraintTop_toTopOf="@+id/scriptDropDown"
+/>
+
+    <Spinner
+        android:id="@+id/scriptDropDown"
+        android:layout_width="150dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/custom_script_dropdown"
+        android:spinnerMode="dropdown"
+        app:layout_constraintStart_toEndOf="@+id/scriptTitle"
+        app:layout_constraintTop_toTopOf="@+id/scriptTitle" />
+
+
+    <ImageButton
+        android:id="@+id/editButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="-2dp"
+        android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
+        android:src="@drawable/edit_icon"
+        app:layout_constraintStart_toEndOf="@+id/arrowDropDown"
+        app:layout_constraintTop_toTopOf="@+id/scriptDropDown" />
+
+
+    <ImageButton
+        android:id="@+id/newScriptButton"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="2dp"
+        android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
+        android:src="@drawable/new_script_icon"
+        app:layout_constraintStart_toEndOf="@+id/editButton"
+        app:layout_constraintTop_toTopOf="@+id/scriptDropDown" />
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="125dp"
+        android:layout_height="43dp"
+
+        android:layout_marginBottom="10dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/script_card_border"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@+id/script_board_recycler_view"
+        app:layout_constraintStart_toStartOf="@+id/script_board_recycler_view" />
+
+    <TextView
+        android:id="@+id/addText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="@string/add_step"
+        android:textAlignment="center"
+        android:textColor="@color/whiteMainColor"
+
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@+id/addButton"
+        app:layout_constraintStart_toStartOf="@+id/addButton"
+        app:layout_constraintTop_toTopOf="@+id/addButton"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/plus_icon"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/plus_button"
+        app:layout_constraintBottom_toBottomOf="@+id/addButton"
+        app:layout_constraintEnd_toEndOf="@+id/addButton"
+        app:layout_constraintTop_toTopOf="@+id/addButton"
+ />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/script_board_recycler_view"
+        android:layout_width="325dp"
+        android:layout_height="300dp"
+        android:paddingTop="2dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintEnd_toEndOf="@+id/lightsBorder"
+        app:layout_constraintStart_toStartOf="@+id/lightsBorder"
+        app:layout_constraintTop_toTopOf="@+id/lightsBorder" />
+
+    <ImageView
+        android:id="@+id/lightsBorder"
+        android:layout_width="325dp"
+        android:layout_height="302dp"
+        android:layout_marginTop="90dp"
+        android:background="@drawable/script_board_border"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/scriptDropDown" />
+
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="125dp"
+        android:layout_height="43dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/script_card_border"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@+id/script_board_recycler_view"
+        app:layout_constraintEnd_toEndOf="@+id/script_board_recycler_view" />
+
+    <TextView
+        android:id="@+id/deleteText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:text="@string/resetScript"
+        android:textAlignment="center"
+        android:textColor="@color/whiteMainColor"
+
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@+id/deleteButton"
+        app:layout_constraintStart_toStartOf="@+id/deleteButton"
+        app:layout_constraintTop_toTopOf="@+id/deleteButton"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/binIcon"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginEnd="5dp"
+        android:src="@drawable/reset_icon"
+        app:layout_constraintBottom_toBottomOf="@+id/deleteButton"
+        app:layout_constraintEnd_toEndOf="@+id/deleteButton"
+        app:layout_constraintTop_toTopOf="@+id/deleteButton"
+ />
+
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/TimerText"
+        android:textColor="@color/whiteMainColor"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/loopCheckBox" />
+
+
+    <TextView
+        android:id="@+id/durationText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="4dp"
+        android:text="Durée :           Percussions"
+        android:textColor="@color/whiteMainColor"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/timerText" />
+
+    <TextView
+        android:id="@+id/speedText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="6dp"
+        android:text="Vitesse :           BPM"
+        android:textColor="@color/whiteMainColor"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/durationText" />
+
+    <EditText
+        android:id="@+id/speedInputField"
+        style="@style/CustomEditTextStyle"
+        android:layout_width="40dp"
+        android:layout_height="25dp"
+        android:layout_marginStart="73dp"
+        android:autofillHints="60"
+        android:background="@drawable/button_shape"
+        android:gravity="top|center_horizontal"
+        android:inputType="number"
+        android:paddingBottom="1dp"
+        android:selectAllOnFocus="true"
+
+        android:text="60"
+        android:textColor="@color/b"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@+id/speedText"
+        app:layout_constraintTop_toTopOf="@+id/speedText"
+        tools:ignore="LabelFor" />
+
+    <EditText
+        android:id="@+id/durationInputField"
+        style="@style/CustomEditTextStyle"
+        android:layout_width="40dp"
+        android:layout_height="25dp"
+        android:layout_marginStart="61dp"
+        android:autofillHints="60"
+        android:background="@drawable/button_shape"
+        android:gravity="top|center_horizontal"
+        android:inputType="number"
+        android:paddingBottom="1dp"
+        android:selectAllOnFocus="true"
+        android:text="4"
+        android:textColor="@color/b"
+
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@+id/durationText"
+        app:layout_constraintTop_toTopOf="@+id/durationText"
+        tools:ignore="LabelFor" />
+
+    <TextView
+        android:id="@+id/optionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/optionsTitle"
+        android:textColor="@color/greenMainColor"
+        android:textSize="26sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/script_board_recycler_view" />
+
+    <CheckBox
+        android:id="@+id/loopCheckBox"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="12dp"
+        android:buttonTint="@color/whiteMainColor"
+        android:scaleX="1.2"
+        android:scaleY="1.2"
+        android:text="@string/loopText"
+        android:textColor="@color/whiteMainColor"
+        android:textSize="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/optionTitle" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
