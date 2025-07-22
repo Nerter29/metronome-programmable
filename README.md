@@ -1,14 +1,10 @@
-DESCRIPTION:  
+# Description:  
 
-Il s'agit d'un application android qui fait metreonome qu'on peut programmer, pour que les changements de tempo et de rythme de la musique se fassent automatiquement.  
+Android application that allows you to program a metronome so that changes in tempo and rhythm of the music are made automatically  
 
-INSTALLATION:  
+# Installation:  
 
--Allez sur votre telephone android  
--télechargez le fichier Metronome Programmable.apk  
--allez dans vos téléchargement et appuyez sur le .apk  
--votre système vous demandera peut être d'autoriser votre gestionnaire de fichiers à installer des applications, il faudra l'y autoriser.  
-
-AVENIR:  
-
-Ce projet sera normalement bientôt disponible sur playstore, il faudra attendre que je sois majeur pour y publier l'appli (bientot)
+- Go to your Android phone
+- Download the Metronome Programmable.apk file
+- Go to your downloads and tap the .apk file
+- Your system may ask you to allow your file manager to install apps, you'll need to allow it.
